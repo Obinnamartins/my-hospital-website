@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBY-Health Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    rel="stylesheet"
+    href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+    <!-- header  -->
+    <header class="header">
+        <!-- logo -->
+        <div class="logo">
+            <span class="oby">OBY</span><span class="health">-HEALTH</span>
+        </div>
+
+         <!-- hamburger -->
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <!-- navigation links -->
+        <nav id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#facilities">Facilities</a>
+            <a href="#departments">Departments</a>
+            <a href="#medical staff">Medical Staff</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#appointment">Book Appointment</a>
+            <a href="#drugs">Buy Drugs</a>
+            <a href="#contact">Contacts Us</a>
+            <a href="#login">Login</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <h1>Welcome to OBY-Health Center</h1>
+        <p>
+            We providing exceptional healthcare service with cutting-edge technology
+            and compassionate care. <br>Your health is our priority.
+        </p>
+        <div class="hero-buttons">
+            <button class="btn primary">Learn More</button>
+            <button class="btn success">Book Appointment</button>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="./IMG_20210708_074602_7.jpg" alt="medical Doctor">
+            </div>
+
+                <div class="about-content">
+                    <h2>A Message from Our Medical Director</h2>
+                    <p>
+                        Welcome to <strong>OBY-Health Center</strong>,where we combine state-of-the-art Medical
+                        technology with compassionate care.Our mission is to provide exceptional    healthcare services focusing
+                        on prevention,accurate diagnosis, and effective treatment.
+                    </p>
+
+                    <p>
+                        At OBY-Health Center ,we believe in a patient-centered approach.Our team of dedication professionals
+                        works collaboratively to ensure that each patient receives personalized care tailored to their unique
+                        needs.
+                    </p>
+
+                    <p>
+                        We are proud to integrate Health Al into our Medical records system, enhancing diagnostic
+                        accuracy and treatment planning.This technology allows us to provide more precise and efficient care while maintaining the highest standards of patient privacy and data security.
+                    </p>
+
+                    <h4>Dr.MARTINS,Medical Director</h4>
+                    <div class="hipaa-badge">HIPAA complaint & Secure Data Protection</div>
+                </div>
+        </div>
+    </section>
+
+    <!-- facilities -->
+    <section id="facilities" class="section">
+        <h2 class="section-title">Our Facilities</h2>
+        <p class="section-subtitle">
+            State-of-the-art medical facilities equipped with the latest technology
+        </p>
+
+        <div class="card-grid">
+            <div class="facility-card">
+                <img src="./emergency unit.webp" alt="Emergency Unit">
+                <h3>Emergency Department</h3>
+                <p>24/7 emergency care with advanced trauma center and rapid response teams.</p>
+                <span class="facility-tag">State-of-the-art facility</span>
+            </div>
+
+            <div class="facility-card">
+                <img src="./x-ray.webp" alt="Diagnostic Unit">
+                <h3>Diagnostic Imaging</h3>
+                <p>MRI,CT,X-Ray,Ultrasound.</p>
+                <span class="facility-tag">Advanced facility</span>
+            </div>
+
+            <div class="facility-card">
+                <img src="./icu..webp" alt="ICU Unit">
+                <h3>ICU</h3>
+                <p>Intensive care monitoring.</p>
+                <span class="facility-tag">Advanced facility</span>
+            </div>
+
+            <div class="facility-card">
+                <img src="./pharm1.webp" alt="Pharmacy Unit">
+                <h3>Pharmacy</h3>
+                <p>Buy drugs online & onsite.</p>
+                <span class="facility-tag">24/7 Service</span>
+            </div>
+
+            <div class="facility-card">
+                <img src="./cdc-hOHzIsuOblE-unsplash.jpg" alt="Laboratory Unit">
+                <h3>Laboratory</h3>
+                <p>Fast and accurate tests.</p>
+                <span class="facility-tag">Advanced facility</span>
+            </div>
+
+            <div class="facility-card">
+                <img src="./sakarie-mustafe-hidig-pbznkLXhGmo-unsplash.jpg" alt="Surgical Unit">
+                <h3>Surgical Unit</h3>
+                <p>Modern operating rooms.</p>
+                <span class="facility-tag">Sterile & Safe</span>
+            </div>
+
+            <div class="facility-card">
+                <img src="./istockphoto-1413506137-612x612.webp" alt="Maternity Ward">
+                <h3>Maternity Ward</h3>
+                <p>Mother & Baby care.</p>
+                <span class="facility-tag">Comfort Care</span>
+            </div>
+
+            <div class="facility-card">
+                <img src="./yury-kirillov-UNRW1dD2xjI-unsplash.jpg" alt="Physiotherapy unit">
+                <h3>Physiotherapy</h3>
+                <p>Rehabilitation Service.</p>
+                <span class="facility-tag">Wellness Care</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Department section -->
+    <section id="departments" class="section">
+        <h2 class="section-title">Our Medical Departments</h2>
+        <p class="section-subtitle">
+            Specialized care units with expert medical professionals
+        </p>
+
+        <div class="card-grid">
+            <div class="info-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                    <h3>Cardiology</h3>
+                    <p>Comprehensive heart care and cardiovascular treatments</p>
+                    <div class="card-footer">
+                        <span>8 Specialists</span>
+                        <span>24 Bed Spaces</span>
+                    </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon-circle">
+                     <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                    <h3>Neurology</h3>
+                    <p>Brain and nervous system disorder treatments</p>
+                    <div class="card-footer">
+                        <span>6 Specialists</span>
+                        <span>18 Bed Spaces</span>
+                    </div>
+                
+            </div>
+
+            <div class="info-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                    <h3>Pediatrics</h3>
+                    <p>Child healthcare from infancy to adolescence</p>
+                    <div class="card-footer">
+                        <span>7 Specialists</span>
+                        <span>22 Bed Spaces</span>
+                    </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                    <h3>Orthopedics</h3>
+                    <p>Bone,Joint, and musculoskeletal care</p>
+                    <div class="card-footer">
+                        <span>5 Specialists</span>
+                        <span>16 Bed Spaces</span>
+                    </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                    <h3>Dermatology</h3>
+                    <p>Skin treatment & care</p>
+                    <div class="card-footer">
+                        <span>4 Specialists</span>
+                        <span>10 Bed Spaces</span>
+                    </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                    <h3>Oncology</h3>
+                    <p>Cancer diagnosis & treatment</p>
+                    <div class="card-footer">
+                        <span>6 Specialists</span>
+                        <span>20 Bed Spaces</span>
+                    </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                    <h3>Gynecology</h3>
+                    <p>Women's health services</p>
+                    <div class="card-footer">
+                        <span>5 Specialists</span>
+                        <span>14  Bed Spaces</span>
+                    </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                    <h3>Radiology</h3>
+                    <p>Medical Imaging services</p>
+                    <div class="card-footer">
+                        <span>3 Specialists</span>
+                        <span>12 Bed Spaces</span>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- medical staff -->
+    <section id="medical staff" class="section">
+        <h2 class="section-title">Our Medical Staff</h2>
+        <p class="section-subtitle">
+            Meet our of dedicated healthcare professionals
+        </p>
+
+        <div class="card-grid">
+            <div class="info-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.15.17_4cefc804.jpg" alt="Dr.Obi">
+                <h3>Dr.obi</h3>
+                <p>Cardiologist</p>
+                <span>Specialty:Intervention Cardiologist</span>
+            </div>
+        
+            <div class="info-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.15.07_9c15e4da.jpg" alt="Dr.Sarah">
+                <h3>Dr.Sarah</h3>
+                <p>Pediatrics</p>
+                <span>Specialty:Child Development</span>
+            </div>
+
+            <div class="info-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.15.49_18e518a4.jpg" alt="Nurse Brown">
+                <h3>Nurse Brown</h3>
+                <p>Head Nurse</p>
+                <span>Specialty:Patient Care</span>
+            </div>
+
+            <div class="info-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.15.15_022ff983.jpg" alt="Dr.Williams">
+                <h3>Dr.Williams</h3>
+                <p>Neurologist</p>
+                <span>Specialty:Brain Tumor</span>
+            </div>
+
+            <div class="info-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.15.12_90b339b3.jpg" alt="Pharm.Martins">
+                <h3>Pharm.Martins</h3>
+                <p>Pharmacist</p>
+                <span>Specialty:Pharmacological</span>
+            </div>
+
+            <div class="info-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.15.13_397d8db1.jpg" alt="Dr.Philip">
+                <h3>Dr.Philip</h3>
+                <p>Radiologist</p>
+                <span>Specialty:X-RAY</span>
+            </div>
+
+            <div class="info-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.15.07_d5833d13.jpg" alt="Dr.Ene">
+                <h3>Dr.Ene</h3>
+                <p>Physiotherapist</p>
+                <span>Specialty:Ankle</span>
+            </div>
+
+            <div class="info-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.15.06_1706629c.jpg" alt="Dr.Eme">
+                <h3>Dr.Eme</h3>
+                <p>LAB Scientist</p>
+                <span>Specialty:DNA Test</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+        <h2 class="section-title">Patient Testimonials</h2>
+        <p class="section-subtitle">
+            What our patients says about their experience
+        </p>
+        <div class="testimonial-container">
+            <div class="testimonial-active">
+                
+                <img src="./IMG_20220729_095546_556.jpg" alt="James wilson">
+                <h4>James wilson</h4>
+                <p>
+                    "The care i received At OBY-Health Center was amazing.The staff are very attentive to their work and the doctors took there time explain everything.The Health AI system helped identify my condition quickly leading to effective treatment "
+                </p>
+                <span>Cardiac patient</span>
+
+            </div>
+
+            <div class="testimonial-active">
+                
+                <img src="./FB_IMG_16191266094842353.jpg" alt="James wilson">
+                <h4>Martha</h4>
+                <p>
+                    "All i can say is thank you OBY-Healthcare center,You guys are doing well.Keep it up "
+                </p>
+                <br>
+                <span>Ulcer patient</span>
+            </div>
+
+            <div class="testimonial-active">
+                
+                <img src="./IMG_20230213_083028_453.jpg" alt="Kingsley">
+                <h4>Kingsley</h4>
+                <p>
+                    "Excellent care,the Doctors and the Nurses are exceptional"
+                </p><br>
+                <span>Malaria patient</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- BOOK APPOINTMENT -->
+    <section id="appointment" class="section">
+        <h2 class="section-title">Book An Appointment Online</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="phone" placeholder="Your Phone Number" required>
+            <select required>
+                <option value="">Select Department</option>
+                <option>Neurologist</option>
+                <option>Cardiologist</option>
+                <option>Pediatrics</option>
+                <option>Radiologist</option>
+                <option>Physiotherapist</option>
+                <option>Lab Scientist</option>
+                <option>Pharmacist</option>
+            </select>
+            <input type="date" placeholder="Date">
+            <input type="time" placeholder="Time" required>
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <!-- Buy Drugs Online -->
+    <section id="drugs" class="section">
+        <h2 class="section-title">Buy drugs Online</h2>
+
+        <div class="card-grid">
+            <div class="drug-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.00.15_bf9bd7db.jpg" alt="paracetamol">
+                <h3>paracetamol</h3>
+                <p>#500</p>
+                <button onclick="addToCart('paracetamol',500,'images/paracetamol.jpg')">Add to cart</button>
+            </div>
+
+            <div class="drug-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.00.15_2aaf2a12.jpg" alt="Diclofenac">
+                <h3>Diclofenac</h3>
+                <p>#2500</p>
+                <button onclick="addToCart('Diclofenac',500,'images/Diclofenac.jpg')">Add to cart</button>
+            </div>
+
+            <div class="drug-card">
+                <img src="./WhatsApp Image 2026-01-07 at 13.59.17_6e208bf7.jpg" alt="Analgesics">
+                <h3>Analgesics</h3>
+                <p>#2000</p>
+                <button onclick="addToCart('Analgesics',2000,'images/Analgesics.jpg')">Add to cart</button>
+            </div>
+
+            <div class="drug-card">
+                <img src="./WhatsApp Image 2026-01-07 at 13.59.16_d3e08fd8.jpg" alt="Ibuprofen">
+                <h3>Ibuprofen</h3>
+                <p>#5000</p>
+                <button onclick="addToCart('Ibuprofen',5000,'images/Ibuprofen.jpg')">Add to cart</button>
+            </div>
+
+            <div class="drug-card">
+                <img src="./WhatsApp Image 2026-01-07 at 13.59.16_2c2a8b4c.jpg" alt="Anti-Malaria">
+                <h3>Anti-Malaria</h3>
+                <p>#1500</p>
+                <button onclick="addToCart('Anti-Malaria',1500,'images/Anti-Malaria.jpg')">Add to cart</button>
+            </div>
+
+            <div class="drug-card">
+                <img src="./WhatsApp Image 2026-01-07 at 13.59.15_7527832c.jpg" alt="Cough Syrup">
+                <h3>Cough Syrup</h3>
+                <p>#1200</p>
+                <button onclick="addToCart('Cough Syrup',1200,'images/Cough Syrup.jpg')">Add to cart</button>
+            </div>
+
+            <div class="drug-card">
+                <img src="./WhatsApp Image 2026-01-07 at 13.59.16_c828dc9d.jpg" alt="Vitamin C">
+                <h3>Vitamin C</h3>
+                <p>#1000</p>
+                <button onclick="addToCart('Vitamin C',1000,'images/Vitamin C.jpg')">Add to cart</button>
+            </div>
+
+            <div class="drug-card">
+                <img src="./WhatsApp Image 2026-01-07 at 14.00.15_c7c9040e.jpg" alt="baclofen">
+                <h3>baclofen</h3>
+                <p>#3000</p>
+                <button onclick="addToCart('baclofen',500,'images/baclofen.jpg')">Add to cart</button>
+            </div>
+        </div>
+
+        <!-- payment section -->
+        <div class="payment-box">
+            <h2 class="section-title">Pay Online</h2>
+            <p class="section-subtitle">Please make payment to the hospital account below and fill in your details</p>
+
+            <!-- Hospital Account -->
+            <div class="account-details">
+                <h3 class="section-title">Hospital Account Details</h3>
+                <p><strong>Account Name:</strong>OBY-Health Center</p>
+                <p><strong>Bank Name:</strong>Zenith Bank</p>
+                <p><strong>Account Number:</strong>2121910154</p>
+            </div>
+
+            <!-- Amount -->
+            <div class="amount-box">
+                <p>Total Amount to pay:</p>
+                <h2># <span id="cartTotalDisplay">0</span></h2>
+            </div>
+
+            <!-- Customer payment form -->
+            <form class="payment-form">
+               <input type="text" placeholder="Customer Full Name"required>
+               <input type="tel" placeholder="Phone Number" required>
+               <input type="text" placeholder="payment Reference/Transaction ID" required>
+
+               <button>Confirm Payment</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- contact us -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- About -->
+            <div class="footer-box">
+                <h3>OBY-Health Center</h3>
+                <p>
+                    providing exceptional healthcare services with cutting-edge
+                    technology and a compassionate touch.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Facilities</a></li>
+                    <li><a href="#">Departments</a></li>
+                    <li><a href="#">Medical Staff</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                    <li><a href="#">Buy Drugs Online</a></li>
+                    <li><a href="#">Book Appointment</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+
+            <!-- Departments -->
+            <div class="footer-box">
+                <h3>Departments</h3>
+                <ul>
+                    <li>Cardiology</li>
+                    <li>Neurology</li>
+                    <li>Pediatrics</li>
+                    <li>Emergency Room</li>
+                    <li>Pharmacy</li>
+                    <li>Radiology</li>
+                    <li>Laboratory</li>
+                </ul>
+            </div>
+
+            <!-- Contact info -->
+            <div class="footer-box">
+                <h3>Contact Info</h3>
+                <p>OBY-TechHub Solution</p>
+                <p>(234)8139472943</p>
+                <p>martinsobinna4life@gmail.com</p>
+                <p><strong>24/7 Emergency Service</strong></p>
+            </div>
+        </div>
+
+        <!-- Bottom Footer -->
+         <div class="footer-section">
+            @2026 OBY-Health Center.All rights reserved.|
+            HIPAA complaint|protected by Advanced security protocols
+         </div>
+    </footer>
+
+    <script>
+const menuToggle = document.getElementById("menu-toggle");
+const navMenu = document.getElementById("nav-menu");
+
+menuToggle.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+});
+
+const reveals = document.querySelectorAll(".section");
+
+window.addEventListener("scroll", () => {
+    reveals.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        const trigger = window.innerHeight - 100;
+
+        if(sectionTop < trigger){
+            section.classList.add("active");
+        }
+    });
+});
+
+</script>
+
+</body>
+</html>
